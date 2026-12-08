@@ -1,0 +1,6 @@
+venv/
+edge_profile/
+browser_profile/
+__pycache__/
+*.pyc
+.env
